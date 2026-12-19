@@ -1,0 +1,33 @@
+{
+  "name": "fangluw-arcade-api",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Hono + MongoDB backend for Carmen's Arcade: accounts, sessions, Battleship, and real-time Liar's Dice over WebSockets.",
+  "type": "module",
+  "main": "server.ts",
+  "scripts": {
+    "dev": "tsx watch --env-file=.env server.ts",
+    "start": "tsx server.ts",
+    "check": "tsc --noEmit -p tsconfig.json"
+  },
+  "engines": {
+    "node": ">=20.6"
+  },
+  "dependencies": {
+    "@fangluw/arcade-core": "^2.0.0",
+    "@hono/node-server": "^2.1.13",
+    "bcrypt": "^6.0.0",
+    "hono": "^4.7.0",
+    "mongodb": "^6.16.0",
+    "tsx": "^4.23.16",
+    "ws": "^8.23.3"
+  },
+  "author": "Carmen Fang",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/bcrypt": "^6.0.0",
+    "@types/node": "^22",
+    "@types/ws": "^8.18.2",
+    "typescript": "^5.9.3"
+  }
+}
